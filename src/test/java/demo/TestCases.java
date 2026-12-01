@@ -34,12 +34,14 @@ public class TestCases {
                 .until(ExpectedConditions.visibilityOfElementLocated(
                         By.xpath("//input[@type='text']")));
         nameTextField.sendKeys("Crio Learner");
+        System.out.println("Entered learner name.");
         WebElement practicingAutomationTextField = new WebDriverWait(driver, Duration.ofSeconds(10))
                 .until(ExpectedConditions.visibilityOfElementLocated(By.tagName("textarea")));
 // epoch time in seconds
         long epoch = System.currentTimeMillis()/1000;
         String date = new java.text.SimpleDateFormat("MM/dd/yyyy HH:mm:ss").format(new java.util.Date (1800000000*1000));
         practicingAutomationTextField.sendKeys("I want to be the best QA Engineer! " + date);
+        System.out.println("Entered automation response.");
 
         //step 4 radio button experience year
         driver.findElement(By.cssSelector("#i19")).click();
@@ -66,7 +68,7 @@ public class TestCases {
 
 
         //step 8 time type
-        driver.findElement(By.xpath("//*[@id='mG61Hd']/div[2]/div/div[2]/div[7]/div/div/div[2]/div/div[1]/div[2]/div[1]/div/div[1]/input")).sendKeys("7");
+        driver.findElement(By.xpath("//*[@id='mG61Hd']/div[2]/div/div[2]/div[7]/div/div/div[2]/div/div[1]/div[2]/div[1]/div/div[1]/input")).sendKeys("07");
         driver.findElement(By.xpath("//*[@id='mG61Hd']/div[2]/div/div[2]/div[7]/div/div/div[2]/div/div[3]/div/div[1]/div/div[1]/input")).sendKeys("30");
 
         // click subimt button
